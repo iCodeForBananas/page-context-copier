@@ -2,9 +2,15 @@
 
 A Chrome extension (Manifest V3) that copies a web page to the clipboard as a structured outline you can paste into an AI agent. The outline keeps the page's nesting (landmarks, lists, tables, forms) and its accessibility info (roles, labels, states, alt text), plus the page's metadata. It leaves out raw HTML.
 
+[![Available in the Chrome Web Store](https://img.shields.io/chrome-web-store/v/kddpemfbdelhbhmijnpcmnhchjhghdob?label=Chrome%20Web%20Store&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/page-context-copier/kddpemfbdelhbhmijnpcmnhchjhghdob)
+
 ![Screenshot](store/screenshot-1.png)
 
 ## Install
+
+**[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/page-context-copier/kddpemfbdelhbhmijnpcmnhchjhghdob)**
+
+Or load it unpacked from source:
 
 1. Open `chrome://extensions` and turn on **Developer mode**.
 2. Click **Load unpacked** and choose this folder (the one with `manifest.json`).
